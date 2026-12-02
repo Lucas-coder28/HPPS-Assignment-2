@@ -1,0 +1,11 @@
+uint_ascii_to_uint_ascii
+uint_ascii_to_uint_be
+uint_ascii_to_uint_le
+uint_be_to_uint_ascii
+uint_be_to_uint_le
+uint_le_to_double_bin
+uint_le_to_uint_ascii
+uint_le_to_uint_be
+double_ascii_to_double_ascii
+double_ascii_to_double_bin
+double_bin_to_double_ascii
