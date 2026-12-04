@@ -15,6 +15,8 @@ int main(void) {
         double average = sum / count;
         write_double_ascii(stdout, average);
         printf("\n");
+    } else {
+        printf("No arguments, cannot calculate mean\n");
     }
 
     return 0;
